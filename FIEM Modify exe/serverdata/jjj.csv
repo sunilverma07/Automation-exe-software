@@ -1,0 +1,7 @@
+ModelName,Date,LogTime,Shift,L1Name,L2Name,L3Name,L4Name,T1V,T2V,T3V,T4V,L1CurrMea,L2CurrMea,L3CurrMea,L4CurrMea,L1CurrTest,L2CurrTest,L3CurrTest,L4CurrTest,T1V2,T2V2,T3V2,T4V2,L1CurrMea2,L2CurrMea2,L3CurrMea2,L4CurrMea2,T1V3,T2V3,T3V3,T4V3,L1CurrMea3,L2CurrMea3,L3CurrMea3,L4CurrMea3,L1VisionTest,L2VisionTest,L3VisionTest,L4VisionTest,Barcode1,Barcode2,Barcode3,Barcode4,Barcode5,Barcode6,Barcode7,Barcode8,Barcode9,Barcode10,status
+HL743,2/20/2026,20:07:47,A,LOWBEAM,HIGH BEAM,,,9,9,,,673,964,0,0,PASS,PASS,,,16,16,,,467,244,0,0,13.5,13.5,0,0,609,840,0,0,PASS,PASS,,, 811981004396474161225-03265,,,,,,,,,,PASS
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ModelName,Date,LogTime,Shift,L1Name,L2Name,L3Name,L4Name,T1V,T2V,T3V,T4V,L1CurrMea,L2CurrMea,L3CurrMea,L4CurrMea,L1CurrTest,L2CurrTest,L3CurrTest,L4CurrTest,T1V2,T2V2,T3V2,T4V2,L1CurrMea2,L2CurrMea2,L3CurrMea2,L4CurrMea2,T1V3,T2V3,T3V3,T4V3,L1CurrMea3,L2CurrMea3,L3CurrMea3,L4CurrMea3,L1VisionTest,L2VisionTest,L3VisionTest,L4VisionTest,Barcode1,Barcode2,Barcode3,Barcode4,Barcode5,Barcode6,Barcode7,Barcode8,Barcode9,Barcode10,status
+XF3P1,17-03-2026,17:23:53,A,POS,,,,9,,,,74,0,0,0,PASS,,,,16,,,,0,0,0,0,0,,,,0,0,0,0,PASS,,,,809811004693530140326-01287,,,,,,,,,,PASS
