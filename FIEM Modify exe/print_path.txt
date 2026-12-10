@@ -1,0 +1,1 @@
+COPY /b cprint.prn \\DESKTOP-S6KPVV0\godex
